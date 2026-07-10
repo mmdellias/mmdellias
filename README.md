@@ -12,13 +12,6 @@
       width="50";
       src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg"/>
    </a>
-   <a href="https://github.com/mmdellias">
-      <img
-      style="background-color: white;"
-      width="50";
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg"/>
-   </a>
-
 </p>
 
 ## 🛠️ Tech Stack
